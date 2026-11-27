@@ -2,6 +2,7 @@ import React, { useEffect, useState, useCallback } from 'react'
 import './ReturnReview.css'
 import ReturnCourierControls from '../components/ReturnCourierControls'
 import ReturnResolutionControls from '../components/ReturnResolutionControls'
+import CodReplacementException from '../components/CodReplacementException'
 import Navbar from './NavbarAdmin'
 import { useParams, useNavigate } from 'react-router-dom'
 
@@ -411,6 +412,7 @@ export default function ReturnReview() {
 
             <ReturnCourierControls request={request} onChanged={loadRequest}/>
             <div className="rr-divider" />
+            <CodReplacementException request={request} onChanged={loadRequest}/>
             <ReturnResolutionControls request={request} onChanged={loadRequest}/>
 
             {message && (
